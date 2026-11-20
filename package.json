@@ -1,0 +1,24 @@
+{
+  "name": "mt1-cse-22-628",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khushicodes1610/MT1-CSE-22-628.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/khushicodes1610/MT1-CSE-22-628/issues"
+  },
+  "homepage": "https://github.com/khushicodes1610/MT1-CSE-22-628#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
