@@ -1,0 +1,33 @@
+@baseUrl = http://localhost:3000
+
+### Add a student
+POST {{baseUrl}}/api/students
+Content-Type: application/json
+
+{
+  "name": "Khushi Gill",
+  "course": "CSE",
+  "age": 20
+}
+
+### Get all students
+GET {{baseUrl}}/api/students
+
+### Filter students by course
+GET {{baseUrl}}/api/students?course=CSE
+
+### Get student by ID
+GET {{baseUrl}}/api/students/1
+
+### Update student
+PUT {{baseUrl}}/api/students/1
+Content-Type: application/json
+
+{
+  "name": "Khushi Gill",
+  "course": "CSE-AI",
+  "age": 20
+}
+
+### Delete student
+DELETE {{baseUrl}}/api/students/1
